@@ -2047,6 +2047,271 @@
   "added": "2026-11-23T02:58:00.000Z"
  },
  {
+  "id": "hojicha-earl-grey-chocolate-cookies",
+  "title": "Hojicha Earl Grey Milk Chocolate Cookies",
+  "cat": "bakes",
+  "art": "cookie-hojicha",
+  "added": "2026-12-07T00:18:00.000Z",
+  "time": "30 min chill + 14–16 min bake",
+  "yield": "4 large cookies",
+  "level": "Medium",
+  "blurb": "Nutty brown butter, roasted hojicha, fragrant Earl Grey and pockets of melty chocolate. Slightly crisp edges with soft, fudgy centres.",
+  "scale": {
+   "kind": "count",
+   "base": 4,
+   "unit": "cookies"
+  },
+  "ingredients": [
+   [
+    "70 g",
+    "Unsalted butter (before browning)"
+   ],
+   [
+    "52 g",
+    "Brown sugar"
+   ],
+   [
+    "18 g",
+    "White sugar"
+   ],
+   [
+    "30 g",
+    "Milk, plus a splash extra if needed"
+   ],
+   [
+    "80 g",
+    "All-purpose flour"
+   ],
+   [
+    "4 g (2 tsp)",
+    "Hojicha powder"
+   ],
+   [
+    "2 tea bags",
+    "Earl Grey tea"
+   ],
+   [
+    "2 g",
+    "Baking soda"
+   ],
+   [
+    "½ tsp",
+    "Vanilla extract"
+   ],
+   [
+    "2 pinches",
+    "Salt"
+   ],
+   [
+    "50–60 g",
+    "Milk or dark chocolate"
+   ],
+   [
+    "for topping",
+    "Flaky salt"
+   ]
+  ],
+  "ingNote": "**Butter note:** Brown 70 g butter and weigh out 56 g after browning. This accounts for moisture lost during browning.",
+  "steps": [
+   "# Brown the butter",
+   "Place 70 g butter in a saucepan over medium-low heat.",
+   "Stir occasionally as it melts and begins foaming.",
+   "Continue cooking until you see golden-brown milk solids at the bottom and smell a nutty aroma.",
+   "Remove from heat.",
+   "Weigh out 56 g browned butter.",
+   "# Infuse the Earl Grey",
+   "Cut open 2 Earl Grey tea bags.",
+   "Add the tea leaves to the warm browned butter.",
+   "Let steep for **3–5 minutes**.",
+   "Strain out the tea leaves using a fine-mesh sieve if you prefer a smooth cookie texture.",
+   "Allow the butter to cool slightly.",
+   "# Mix the wet ingredients",
+   "In a mixing bowl, combine:",
+   "- 56 g infused brown butter",
+   "- 52 g brown sugar",
+   "- 18 g white sugar",
+   "Whisk until well combined.",
+   "Add 30 g milk and ½ tsp vanilla extract.",
+   "Mix until incorporated.",
+   "# Add the dry ingredients",
+   "In a separate bowl, whisk together:",
+   "- 80 g all-purpose flour",
+   "- 4 g hojicha powder",
+   "- 2 g baking soda",
+   "- 2 pinches salt",
+   "Add the dry ingredients to the wet mixture.",
+   "Fold gently with a spatula until just combined.",
+   "> Avoid overmixing. If the dough is too crumbly, add a splash of milk to the batter.",
+   "# Add the chocolate",
+   "Roughly chop 50–60 g milk or dark chocolate.",
+   "Fold into the cookie dough.",
+   "Reserve a few chocolate chunks for decorating the tops.",
+   "# Chill and portion",
+   "Refrigerate the dough for **30 minutes**.",
+   "Divide into equal portions, one per cookie.",
+   "Shape into tall cookie dough balls rather than flattening them.",
+   "Press the reserved chocolate chunks onto the tops.",
+   "# Bake",
+   "Preheat oven to **325°F (163°C)**.",
+   "Line a baking tray with parchment paper.",
+   "Arrange the cookies with plenty of space between them.",
+   "Bake for approximately **14–16 minutes**.",
+   "> Edges should be set and slightly golden, and centres soft but not like wet batter. The cookies should hold their shape when gently nudged. If the centres still look paste-like, add another 2 minutes.",
+   "# Cool",
+   "Remove from the oven.",
+   "Sprinkle with flaky salt.",
+   "Leave on the baking tray for **15 minutes**.",
+   "Transfer to a cooling rack.",
+   "> The residual heat will help the centres finish setting."
+  ],
+  "tips": [
+   "**Dough too crumbly?** Add a splash of milk to the batter.",
+   "**Chocolate:** Use milk or dark chocolate, roughly chopped rather than chocolate chips. You'll get bigger melted chocolate pockets.",
+   "**Texture:** Keep the dough balls tall. This helps maintain a thicker centre while the edges bake.",
+   "**Flavour:** Don't increase the hojicha too much. You want the roasted tea flavour to complement, rather than overpower, the Earl Grey.",
+   "Don't wait for the centres to become completely firm in the oven."
+  ],
+  "notes": "**Expected result:** Large, chewy cookies with nutty brown butter, earthy hojicha, a subtle bergamot aroma and sweet chocolate. Best enjoyed slightly warm after resting for 15 minutes! 🍪"
+ },
+ {
+  "id": "thai-milk-tea-cookies",
+  "title": "Thai Milk Tea Cookies",
+  "cat": "bakes",
+  "art": "cookie-thai",
+  "added": "2026-12-07T00:18:02.000Z",
+  "time": "30 min infuse + 20 min chill + 10–12 min bake",
+  "yield": "10–12 cookies",
+  "level": "Medium",
+  "blurb": "Chewy, medium-thin cookies made with ChaTraMue Thai tea butter and condensed milk, finished with a drizzle of condensed milk. Thai iced milk tea in cookie form.",
+  "scale": {
+   "kind": "count",
+   "base": 11,
+   "lo": 10,
+   "hi": 12,
+   "unit": "cookies"
+  },
+  "ingredients": [
+   [
+    "#",
+    "Thai tea-infused butter"
+   ],
+   [
+    "130 g",
+    "Unsalted butter"
+   ],
+   [
+    "15 g",
+    "ChaTraMue Thai tea leaves"
+   ],
+   [
+    "#",
+    "Cookie dough"
+   ],
+   [
+    "115 g",
+    "Strained Thai tea-infused butter"
+   ],
+   [
+    "65 g",
+    "Brown sugar"
+   ],
+   [
+    "45 g",
+    "Granulated sugar"
+   ],
+   [
+    "30 g",
+    "Sweetened condensed milk"
+   ],
+   [
+    "20 g",
+    "Evaporated milk"
+   ],
+   [
+    "18 g",
+    "Egg yolk (approx. 1 large yolk)"
+   ],
+   [
+    "½ tsp",
+    "Vanilla extract"
+   ],
+   [
+    "175 g",
+    "All-purpose flour"
+   ],
+   [
+    "½ tsp",
+    "Baking soda"
+   ],
+   [
+    "¼ tsp",
+    "Salt"
+   ],
+   [
+    "5 g",
+    "Milk powder (optional, recommended)"
+   ],
+   [
+    "#",
+    "Topping"
+   ],
+   [
+    "as needed",
+    "Sweetened condensed milk"
+   ],
+   [
+    "optional",
+    "Flaky sea salt"
+   ]
+  ],
+  "ingNote": "Each cookie is a 45 gram portion of dough.",
+  "steps": [
+   "# Infuse the butter",
+   "Cut butter into cubes and melt in a small saucepan over low heat.",
+   "Add 15 g Thai tea leaves.",
+   "Keep on very low heat for **5–8 minutes**, stirring occasionally. Do not brown the butter.",
+   "Remove from heat and steep for another **10 minutes**.",
+   "Strain through a fine-mesh sieve lined with cheesecloth or a coffee filter. Press gently to extract the butter.",
+   "Weigh out exactly 115 g. If you have less, top up with regular melted butter.",
+   "Refrigerate until softened but pliable, similar to room-temperature butter.",
+   "> The butter should not be liquid when you start making the dough.",
+   "# Prepare the cookie dough",
+   "Cream 115 g infused butter, brown sugar and granulated sugar for **2–3 minutes** until lighter and fluffy.",
+   "Add condensed milk and mix until incorporated.",
+   "Add evaporated milk, egg yolk and vanilla extract. Mix until smooth.",
+   "In a separate bowl, whisk together flour, baking soda, salt and milk powder.",
+   "Gradually add dry ingredients to the wet mixture.",
+   "Fold until just combined. Do not overmix.",
+   "> The dough should be soft and slightly tacky, but scoopable.",
+   "# Chill and portion",
+   "Refrigerate dough for approximately **20 minutes**.",
+   "Divide into 45 gram portions.",
+   "Roll into balls.",
+   "Gently flatten each into a thick disc, approximately 1.5–2 cm tall.",
+   "> Don't chill for too long, because you want the cookies to spread.",
+   "# Bake",
+   "Preheat oven to **350°F (175°C)**.",
+   "Line a baking tray with parchment paper.",
+   "Arrange cookies with at least 7–8 cm between them.",
+   "Bake for **10–12 minutes**.",
+   "> Look for set edges with light golden colouring, centres that still look slightly soft, and lightly browned bottoms.",
+   "Let cookies rest on the baking tray for **10 minutes** before transferring to a cooling rack.",
+   "# Condensed milk drizzle",
+   "Let cookies cool completely.",
+   "Transfer condensed milk into a small piping bag or ziplock bag.",
+   "Snip a tiny corner.",
+   "Drizzle thin lines across the cookies.",
+   "Finish with a tiny pinch of flaky sea salt if desired.",
+   "> No need to dilute the condensed milk with evaporated milk!"
+  ],
+  "tips": [
+   "**Bake one test cookie first.** If it doesn't spread enough, flatten the remaining portions a little more before baking.",
+   "**Shape:** medium-thin and slightly spread, with lightly crisp edges and a soft, chewy centre.",
+   "**Flavour:** strong Thai tea aroma with a milky, caramel-like sweetness."
+  ],
+  "notes": "These should taste like Thai iced milk tea in cookie form. 🤎"
+ },
+ {
   "id": "eggless-milk-soft-bread-rolls",
   "title": "Japanese Milk Buns",
   "cat": "bakes",
@@ -2208,7 +2473,7 @@
   "art": "spanish",
   "added": "2026-11-26T00:24:59.000Z",
   "time": "5 minutes",
-  "yield": "one 16 oz latte",
+  "yield": "1 latte",
   "level": "Easy",
   "blurb": "AeroPress coffee sweetened with condensed milk and poured over cold milk and ice, for a caramel-brown top melting into a pale, creamy bottom.",
   "scale": {
@@ -2239,7 +2504,7 @@
    ],
    [
     "180 g",
-    "Cold whole milk"
+    "Cold milk of choice"
    ],
    [
     "as needed",
@@ -2252,7 +2517,7 @@
    "Press into a small cup.",
    "While hot, whisk in 30 g condensed milk until fully dissolved.",
    "Let the coffee mixture cool for **2–3 minutes**.",
-   "Fill your 16 oz glass with cold milk.",
+   "Fill your glass with cold milk.",
    "Add ice.",
    "Slowly pour the coffee-condensed milk mixture over the ice."
   ],
@@ -2687,6 +2952,272 @@
   "steps": [],
   "tips": [],
   "notes": "Make the rosemary-infused honey from the Syrups tab first. Sparkling is the one to put on the home café menu."
+ },
+ {
+  "id": "golden-yuzu-oolong",
+  "title": "HEYTEA-Inspired Golden Yuzu Oolong",
+  "cat": "sips",
+  "art": "yuzu",
+  "added": "2026-12-07T00:18:01.000Z",
+  "time": "10 min + chilling",
+  "yield": "1 serving",
+  "level": "Easy",
+  "blurb": "A refreshing, floral oolong fruit tea with bright yuzu citrus, little bits of candied yuzu peel and a clean tea finish. No added sugar.",
+  "scale": {
+   "kind": "count",
+   "base": 1,
+   "unit": "servings"
+  },
+  "variantLabel": "style",
+  "variants": [
+   {
+    "name": "iced, still",
+    "dot": "#93ADA8",
+    "yield": "1 serving (500 mL cup)",
+    "ingredients": [
+     [
+      "#",
+      "Oolong tea base"
+     ],
+     [
+      "6 g",
+      "Oolong tea leaves"
+     ],
+     [
+      "200 g",
+      "Water (90°C)"
+     ],
+     [
+      "#",
+      "Yuzu mixture"
+     ],
+     [
+      "35 g",
+      "Korean-style yuzu marmalade (yuja-cheong)"
+     ],
+     [
+      "5 g",
+      "Freshly squeezed lemon juice"
+     ],
+     [
+      "#",
+      "To assemble"
+     ],
+     [
+      "100 g",
+      "Cold water"
+     ],
+     [
+      "150 g",
+      "Ice"
+     ],
+     [
+      "#",
+      "Garnish (optional)"
+     ],
+     [
+      "1",
+      "Thin lemon wheel, on the rim"
+     ],
+     [
+      "",
+      "Small spoonful of yuzu peel, floating on top"
+     ],
+     [
+      "",
+      "A little lemon zest"
+     ]
+    ],
+    "ingNote": "",
+    "steps": [
+     "# Brew the oolong tea",
+     "Heat 200 g water to approximately **90°C**.",
+     "Add 6 g oolong tea leaves.",
+     "Steep for **4 minutes**.",
+     "Strain out all the tea leaves.",
+     "Refrigerate until completely chilled.",
+     "# Prepare the yuzu mixture",
+     "Weigh 35 g Korean yuzu marmalade.",
+     "Add 5 g fresh lemon juice.",
+     "Stir until combined.",
+     "Gently break up some of the larger yuzu pieces to distribute the citrus throughout the drink.",
+     "# Assemble the drink",
+     "Add the yuzu mixture to a cocktail shaker.",
+     "Pour in 200 g chilled oolong tea.",
+     "Add 100 g cold water.",
+     "Add approximately 150 g ice.",
+     "Shake vigorously for **10–15 seconds**.",
+     "Pour everything into a 500 mL serving cup."
+    ],
+    "tips": [
+     "**Too sweet?** Add 20–30 g cold water.",
+     "**Not citrusy enough?** Add 5–10 g yuzu marmalade.",
+     "**Too tart?** Add 5 g yuzu marmalade.",
+     "**Too tea-forward?** Add 5 g cold water.",
+     "**Not fragrant enough?** Add a tiny bit of fresh lemon zest."
+    ]
+   },
+   {
+    "name": "iced, sparkling",
+    "dot": "#E8B64C",
+    "yield": "1 serving (500 mL cup)",
+    "ingredients": [
+     [
+      "#",
+      "Oolong tea base"
+     ],
+     [
+      "6 g",
+      "Oolong tea leaves"
+     ],
+     [
+      "200 g",
+      "Water (90°C)"
+     ],
+     [
+      "#",
+      "Yuzu mixture"
+     ],
+     [
+      "35 g",
+      "Korean-style yuzu marmalade (yuja-cheong)"
+     ],
+     [
+      "5 g",
+      "Freshly squeezed lemon juice"
+     ],
+     [
+      "#",
+      "To assemble"
+     ],
+     [
+      "100 g",
+      "Sparkling water, chilled"
+     ],
+     [
+      "150 g",
+      "Ice"
+     ],
+     [
+      "#",
+      "Garnish (optional)"
+     ],
+     [
+      "1",
+      "Thin lemon wheel, on the rim"
+     ],
+     [
+      "",
+      "Small spoonful of yuzu peel, floating on top"
+     ],
+     [
+      "",
+      "A little lemon zest"
+     ]
+    ],
+    "ingNote": "",
+    "steps": [
+     "# Brew the oolong tea",
+     "Heat 200 g water to approximately **90°C**.",
+     "Add 6 g oolong tea leaves.",
+     "Steep for **4 minutes**.",
+     "Strain out all the tea leaves.",
+     "Refrigerate until completely chilled.",
+     "# Prepare the yuzu mixture",
+     "Weigh 35 g Korean yuzu marmalade.",
+     "Add 5 g fresh lemon juice.",
+     "Stir until combined.",
+     "Gently break up some of the larger yuzu pieces to distribute the citrus throughout the drink.",
+     "# Assemble the drink",
+     "Add the yuzu mixture to a cocktail shaker.",
+     "Pour in 200 g chilled oolong tea and add the ice.",
+     "Shake for **10–15 seconds**, then pour into a 500 mL serving cup.",
+     "Top with 100 g sparkling water and stir gently to keep the bubbles.",
+     "> Add the sparkling water after shaking, never into the shaker."
+    ],
+    "tips": [
+     "**Too sweet?** Add 20–30 g cold water.",
+     "**Not citrusy enough?** Add 5–10 g yuzu marmalade.",
+     "**Too tart?** Add 5 g yuzu marmalade.",
+     "**Too tea-forward?** Add 5 g cold water.",
+     "**Not fragrant enough?** Add a tiny bit of fresh lemon zest."
+    ]
+   },
+   {
+    "name": "hot",
+    "dot": "#C97F4E",
+    "yield": "1 mug (about 300 mL)",
+    "ingredients": [
+     [
+      "#",
+      "Oolong tea base"
+     ],
+     [
+      "6 g",
+      "Oolong tea leaves"
+     ],
+     [
+      "300 g",
+      "Water (90°C)"
+     ],
+     [
+      "#",
+      "Yuzu mixture"
+     ],
+     [
+      "35 g",
+      "Korean-style yuzu marmalade (yuja-cheong)"
+     ],
+     [
+      "5 g",
+      "Freshly squeezed lemon juice"
+     ],
+     [
+      "#",
+      "Garnish (optional)"
+     ],
+     [
+      "1",
+      "Thin lemon wheel, on the rim"
+     ],
+     [
+      "",
+      "Small spoonful of yuzu peel, floating on top"
+     ],
+     [
+      "",
+      "A little lemon zest"
+     ]
+    ],
+    "ingNote": "",
+    "steps": [
+     "# Brew the oolong tea",
+     "Heat 300 g water to approximately **90°C**.",
+     "Add 6 g oolong tea leaves.",
+     "Steep for **4 minutes**.",
+     "Strain out all the tea leaves.",
+     "# Prepare the yuzu mixture",
+     "Weigh 35 g Korean yuzu marmalade.",
+     "Add 5 g fresh lemon juice.",
+     "Stir until combined.",
+     "Gently break up some of the larger yuzu pieces to distribute the citrus throughout the drink.",
+     "# Assemble the drink",
+     "Add the yuzu mixture to a mug.",
+     "Pour in the hot oolong tea.",
+     "Stir until the marmalade has dissolved.",
+     "Taste and adjust with a little more yuzu or hot water."
+    ],
+    "tips": [
+     "Let the tea cool for a minute before adding the yuzu so the lemon stays bright.",
+     "**Not citrusy enough?** Add 5–10 g yuzu marmalade."
+    ]
+   }
+  ],
+  "ingredients": [],
+  "ingNote": "",
+  "steps": [],
+  "tips": [],
+  "notes": "Made with **Longyun Alishan Oolong** tea.\n\nFor a first attempt, keep it at 6 g oolong, 35 g yuzu marmalade and 5 g lemon juice. You should taste the floral oolong first, followed by bright yuzu, with sweetness lingering gently at the end."
  },
  {
   "id": "simple-syrup",
